@@ -1,0 +1,166 @@
+{
+  "entities": {
+    "Product": {
+      "title": "Product",
+      "description": "A product offered on the website.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "number" },
+        "titleEn": { "type": "string" }, "titleEs": { "type": "string" }, "titleFr": { "type": "string" },
+        "descEn": { "type": "string" }, "descEs": { "type": "string" }, "descFr": { "type": "string" },
+        "imageUrl": { "type": "string" }, "videoUrl": { "type": "string" },
+        "linkText": { "type": "string" }, "offset": { "type": "boolean" },
+        "images": { "type": "array", "items": { "type": "string" } },
+        "benefitsEn": { "type": "string" }, "benefitsEs": { "type": "string" }, "benefitsFr": { "type": "string" },
+        "compositionEn": { "type": "string" }, "compositionEs": { "type": "string" }, "compositionFr": { "type": "string" },
+        "directionsEn": { "type": "string" }, "directionsEs": { "type": "string" }, "directionsFr": { "type": "string" },
+        "amazonLink": { "type": "string" }
+      }
+    },
+    "GlobalData": {
+      "title": "GlobalData",
+      "description": "Global settings for the website.",
+      "type": "object",
+      "properties": {
+        "logoText": { "type": "string" }, "logoUrl": { "type": "string" }, "logoLink": { "type": "string" },
+        "menu1En": { "type": "string" }, "menu1Es": { "type": "string" }, "menu1Fr": { "type": "string" }, "menu1Link": { "type": "string" },
+        "menu2En": { "type": "string" }, "menu2Es": { "type": "string" }, "menu2Fr": { "type": "string" }, "menu2Link": { "type": "string" },
+        "menu3En": { "type": "string" }, "menu3Es": { "type": "string" }, "menu3Fr": { "type": "string" }, "menu3Link": { "type": "string" },
+        "menu4En": { "type": "string" }, "menu4Es": { "type": "string" }, "menu4Fr": { "type": "string" }, "menu4Link": { "type": "string" },
+        "discountCode": { "type": "string" }, "discountLink": { "type": "string" }
+      }
+    },
+    "HomeData": {
+      "title": "HomeData",
+      "description": "Content for the home page.",
+      "type": "object",
+      "properties": {
+        "badgeEn": { "type": "string" }, "badgeEs": { "type": "string" }, "badgeFr": { "type": "string" },
+        "titleEn": { "type": "string" }, "titleEs": { "type": "string" }, "titleFr": { "type": "string" },
+        "descEn": { "type": "string" }, "descEs": { "type": "string" }, "descFr": { "type": "string" },
+        "button1En": { "type": "string" }, "button1Es": { "type": "string" }, "button1Fr": { "type": "string" },
+        "button2En": { "type": "string" }, "button2Es": { "type": "string" }, "button2Fr": { "type": "string" },
+        "imageUrl": { "type": "string" }
+      }
+    },
+    "AboutData": {
+      "title": "AboutData",
+      "description": "Content for the about page.",
+      "type": "object",
+      "properties": {
+        "badgeEn": { "type": "string" }, "badgeEs": { "type": "string" }, "badgeFr": { "type": "string" },
+        "titleEn": { "type": "string" }, "titleEs": { "type": "string" }, "titleFr": { "type": "string" },
+        "descEn": { "type": "string" }, "descEs": { "type": "string" }, "descFr": { "type": "string" },
+        "stat1Value": { "type": "string" }, "stat1LabelEn": { "type": "string" }, "stat1LabelEs": { "type": "string" }, "stat1LabelFr": { "type": "string" },
+        "stat2Value": { "type": "string" }, "stat2LabelEn": { "type": "string" }, "stat2LabelEs": { "type": "string" }, "stat2LabelFr": { "type": "string" },
+        "image1Url": { "type": "string" }, "image2Url": { "type": "string" }
+      }
+    },
+    "Review": {
+      "title": "Review",
+      "description": "A customer review.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "number" },
+        "name": { "type": "string" }, "location": { "type": "string" }, "initials": { "type": "string" }, "rating": { "type": "number" },
+        "textEn": { "type": "string" }, "textEs": { "type": "string" }, "textFr": { "type": "string" }
+      }
+    },
+    "FooterData": {
+      "title": "FooterData",
+      "description": "Content for the footer.",
+      "type": "object",
+      "properties": {
+        "descEn": { "type": "string" }, "descEs": { "type": "string" }, "descFr": { "type": "string" },
+        "copyrightEn": { "type": "string" }, "copyrightEs": { "type": "string" }, "copyrightFr": { "type": "string" },
+        "navTitleEn": { "type": "string" }, "navTitleEs": { "type": "string" }, "navTitleFr": { "type": "string" },
+        "navLink1En": { "type": "string" }, "navLink1Es": { "type": "string" }, "navLink1Fr": { "type": "string" }, "navLink1Url": { "type": "string" },
+        "navLink2En": { "type": "string" }, "navLink2Es": { "type": "string" }, "navLink2Fr": { "type": "string" }, "navLink2Url": { "type": "string" },
+        "navLink3En": { "type": "string" }, "navLink3Es": { "type": "string" }, "navLink3Fr": { "type": "string" }, "navLink3Url": { "type": "string" },
+        "navLink4En": { "type": "string" }, "navLink4Es": { "type": "string" }, "navLink4Fr": { "type": "string" }, "navLink4Url": { "type": "string" },
+        "infoTitleEn": { "type": "string" }, "infoTitleEs": { "type": "string" }, "infoTitleFr": { "type": "string" },
+        "infoLink1En": { "type": "string" }, "infoLink1Es": { "type": "string" }, "infoLink1Fr": { "type": "string" }, "infoLink1Url": { "type": "string" },
+        "infoLink2En": { "type": "string" }, "infoLink2Es": { "type": "string" }, "infoLink2Fr": { "type": "string" }, "infoLink2Url": { "type": "string" },
+        "infoLink3En": { "type": "string" }, "infoLink3Es": { "type": "string" }, "infoLink3Fr": { "type": "string" }, "infoLink3Url": { "type": "string" },
+        "infoLink4En": { "type": "string" }, "infoLink4Es": { "type": "string" }, "infoLink4Fr": { "type": "string" }, "infoLink4Url": { "type": "string" },
+        "supportTitleEn": { "type": "string" }, "supportTitleEs": { "type": "string" }, "supportTitleFr": { "type": "string" },
+        "supportDescEn": { "type": "string" }, "supportDescEs": { "type": "string" }, "supportDescFr": { "type": "string" },
+        "contactBtnEn": { "type": "string" }, "contactBtnEs": { "type": "string" }, "contactBtnFr": { "type": "string" }, "contactBtnUrl": { "type": "string" },
+        "instagramUrl": { "type": "string" }, "twitterUrl": { "type": "string" }, "facebookUrl": { "type": "string" }
+      }
+    },
+    "DiscountLead": {
+      "title": "DiscountLead",
+      "description": "A lead for a discount.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "number" },
+        "firstName": { "type": "string" }, "lastName": { "type": "string" },
+        "phone": { "type": "string" }, "email": { "type": "string" },
+        "country": { "type": "string" }, "city": { "type": "string" },
+        "date": { "type": "string" }
+      }
+    },
+    "NewsletterLead": {
+      "title": "NewsletterLead",
+      "description": "A lead for the newsletter.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "number" },
+        "email": { "type": "string" },
+        "date": { "type": "string" }
+      }
+    },
+    "WelcomePopupData": {
+      "title": "WelcomePopupData",
+      "description": "Content for the welcome popup.",
+      "type": "object",
+      "properties": {
+        "isActive": { "type": "boolean" },
+        "imageUrl": { "type": "string" },
+        "titleEn": { "type": "string" }, "titleEs": { "type": "string" }, "titleFr": { "type": "string" },
+        "descEn": { "type": "string" }, "descEs": { "type": "string" }, "descFr": { "type": "string" },
+        "btn1TextEn": { "type": "string" }, "btn1TextEs": { "type": "string" }, "btn1TextFr": { "type": "string" }, "btn1Url": { "type": "string" },
+        "btn2TextEn": { "type": "string" }, "btn2TextEs": { "type": "string" }, "btn2TextFr": { "type": "string" }
+      }
+    }
+  },
+  "firestore": {
+    "/products/{productId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "Products offered on the website."
+    },
+    "/settings/global": {
+      "schema": { "$ref": "#/entities/GlobalData" },
+      "description": "Global settings."
+    },
+    "/settings/home": {
+      "schema": { "$ref": "#/entities/HomeData" },
+      "description": "Home page content."
+    },
+    "/settings/about": {
+      "schema": { "$ref": "#/entities/AboutData" },
+      "description": "About page content."
+    },
+    "/reviews/{reviewId}": {
+      "schema": { "$ref": "#/entities/Review" },
+      "description": "Customer reviews."
+    },
+    "/settings/footer": {
+      "schema": { "$ref": "#/entities/FooterData" },
+      "description": "Footer content."
+    },
+    "/discountLeads/{leadId}": {
+      "schema": { "$ref": "#/entities/DiscountLead" },
+      "description": "Discount leads."
+    },
+    "/newsletterLeads/{leadId}": {
+      "schema": { "$ref": "#/entities/NewsletterLead" },
+      "description": "Newsletter leads."
+    },
+    "/settings/welcomePopup": {
+      "schema": { "$ref": "#/entities/WelcomePopupData" },
+      "description": "Welcome popup content."
+    }
+  }
+}

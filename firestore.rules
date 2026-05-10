@@ -1,0 +1,75 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // ===============================================================
+    // Assumed Data Model
+    // ===============================================================
+    //
+    // Collection: products
+    // Document ID: auto-generated or numeric string
+    // Fields: titleEn, titleEs, titleFr, descEn, descEs, descFr, imageUrl, videoUrl, linkText, offset, images, benefitsEn, benefitsEs, benefitsFr, compositionEn, compositionEs, compositionFr, directionsEn, directionsEs, directionsFr, amazonLink
+    //
+    // Collection: settings
+    // Document ID: global, home, about, footer, welcomePopup
+    // Fields: various string and boolean fields depending on the document
+    //
+    // Collection: reviews
+    // Document ID: auto-generated or numeric string
+    // Fields: name, location, initials, rating, textEn, textEs, textFr
+    //
+    // Collection: discountLeads
+    // Document ID: auto-generated
+    // Fields: firstName, lastName, phone, email, country, city, date
+    //
+    // Collection: newsletterLeads
+    // Document ID: auto-generated
+    // Fields: email, date
+    //
+    // ===============================================================
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isAuthenticated() && request.auth.token.email == "nerooinmarketing@gmail.com" && request.auth.token.email_verified == true;
+    }
+
+    function isValidEmail(email) {
+      return email is string && email.matches("^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$");
+    }
+
+    // ===============================================================
+    // Rules
+    // ===============================================================
+
+    match /products/{productId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /settings/{settingId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /reviews/{reviewId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /discountLeads/{leadId} {
+      allow create: if true && isValidEmail(request.resource.data.email);
+      allow read, update, delete: if isAdmin();
+    }
+
+    match /newsletterLeads/{leadId} {
+      allow create: if true && isValidEmail(request.resource.data.email);
+      allow read, update, delete: if isAdmin();
+    }
+  }
+}
